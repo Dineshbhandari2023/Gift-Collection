@@ -1,0 +1,6 @@
+{
+  "name": "Neupane Gift Collection",
+  "description": "A premium, modern, and elegant gift shop offering curated hampers, customized gifts, flowers, chocolates, and premium sets for every special occasion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
